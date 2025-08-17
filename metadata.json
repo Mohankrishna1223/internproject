@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Commute & Productivity Weather Impact Analyzer",
+  "description": "An application to analyze and predict the impact of weather on traffic, accident risk, and by extension, employee productivity. It provides historical insights, predictive forecasts, and AI-powered recommendations.",
+  "requestFramePermissions": []
+}
